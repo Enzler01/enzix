@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enzix</title>
+<meta name="description" content="Enzix. Einfach exakt.">
+<meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11141c" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f3fd4'/%3E%3Cpath fill='%23fff' d='M8 20h18v5H8zM8 30h14v5H8zM8 40h18v5H8zM32 20h7l17 25h-7zM49 20h7L39 45h-7z'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light dark;--grund:#f6f7fb;--tinte:#161a24;--blau:#2f3fd4;--leise:#4d5466}
+@media (prefers-color-scheme:dark){:root{--grund:#11141c;--tinte:#f2f3f8;--blau:#8f9bff;--leise:#b0b6c6}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:24px;background:var(--grund);color:var(--tinte);font-family:"Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif}
+main{width:min(76vw,600px)}
+h1{margin:0;line-height:0}
+svg{display:block;width:100%;height:auto;overflow:visible}
+p{margin:clamp(26px,6vw,46px) 0 0;text-align:center;font-size:clamp(18px,3.6vw,27px);line-height:1.3;color:var(--leise)}
+@media (prefers-reduced-motion:no-preference){
+.a rect{transform-origin:0 0;animation:zug .7s cubic-bezier(.2,.8,.2,1) both}.a .b2{animation-delay:.08s}.a .b3{animation-delay:.16s}
+.d,p{animation:da .7s ease-out .45s both}p{animation-delay:.95s}
+.x1{animation:links .7s cubic-bezier(.2,.8,.2,1) .3s both}.x2{animation:rechts .7s cubic-bezier(.2,.8,.2,1) .4s both}
+@keyframes zug{from{transform:scaleX(0)}}@keyframes da{from{opacity:0}}
+@keyframes links{from{transform:translate(-35px,-50px);opacity:0}}@keyframes rechts{from{transform:translate(35px,-50px);opacity:0}}}
+</style>
+</head>
+<body>
+<main>
+<h1><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 100" role="img" aria-label="Enzix">
+<g class="a" fill="var(--blau)"><rect class="b1" x="0" y="0" width="72" height="18"/><rect class="b2" x="0" y="41" width="56" height="18"/><rect class="b3" x="0" y="82" width="72" height="18"/></g>
+<g class="d" fill="var(--tinte)"><path d="M106 0H114.300L166 84V0H173V100H164.700L113 16V100H106Z"/><path d="M202 0H266V6.500L211.500 93H266V100H202V93.500L256.500 7H202Z"/><path d="M299 0H306V100H299Z"/></g>
+<g class="x" fill="var(--blau)"><path class="x1" d="M340 0H366L436 100H410Z"/><path class="x2" d="M410 0H436L366 100H340Z"/></g>
+</svg></h1>
+<p>Einfach exakt.</p>
+</main>
+</body>
+</html>
